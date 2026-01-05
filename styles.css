@@ -95,6 +95,8 @@ body {
     padding: 0.5rem 1rem;
     cursor: pointer;
     transition: color 0.3s;
+    text-decoration: none;
+    display: inline-block;
 }
 
 .btn-text:hover {
@@ -110,9 +112,10 @@ body {
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    text-decoration: none;
 }
 
 .btn-primary:hover {
@@ -138,9 +141,10 @@ body {
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    text-decoration: none;
 }
 
 .btn-secondary:hover {
@@ -174,9 +178,10 @@ body {
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    text-decoration: none;
 }
 
 .btn-light:hover {
@@ -193,6 +198,8 @@ body {
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
 }
 
 .btn-outline:hover {
